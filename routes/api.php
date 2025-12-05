@@ -16,7 +16,7 @@ use App\Http\Controllers\AuthController;
  * unprotected routes for user registration and login
  */
 
-
+Route::apiResource('blurays', BlurayController::class);
 
 Route::middleware('auth:sanctum')->group(function () {
     /**
@@ -28,6 +28,7 @@ Route::middleware('auth:sanctum')->group(function () {
      * ============4================
      * bluray API routes
      */
+    //Route::apiResource('blurays', BlurayController::class);
 
     /**
      * ============5================
