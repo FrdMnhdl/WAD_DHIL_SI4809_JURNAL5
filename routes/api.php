@@ -17,6 +17,8 @@ use App\Http\Controllers\AuthController;
  */
 
 
+Route::apiResource('cassettes', CassetteController::class);
+
 
 Route::middleware('auth:sanctum')->group(function () {
     /**
@@ -39,6 +41,7 @@ Route::middleware('auth:sanctum')->group(function () {
      * ============6================
      * cassette API routes
      */
+
 
     /**
      * ============7================
