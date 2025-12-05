@@ -14,15 +14,18 @@ use App\Http\Controllers\AuthController;
 /**
  * =============1================
  * unprotected routes for user registration and login
- */
+*/
+Route::post('/register', [AuthController::class, 'register']);
+Route::post('/login', [AuthController::class, 'login']);
 
-
+Route::apiResource('/vinyls', VinylController::class);
 
 Route::middleware('auth:sanctum')->group(function () {
     /**
      * ============2================
      * user logout route
      */
+    
 
     /**
      * ============4================
